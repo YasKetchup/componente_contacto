@@ -12,6 +12,11 @@ body {
   margin: 0 auto;
   margin-top: 82px;
 }
+@media (min-width: 960px) {
+  .component-container {
+    max-width: 578px;
+  }
+}
 
 .contact-title {
   font-weight: 400;
@@ -19,9 +24,27 @@ body {
   margin-bottom: 25px;
   text-align: center;
 }
+@media (min-width: 960px) {
+  .contact-title {
+    margin-right: 71px;
+  }
+}
 
 .contact {
   width: 100%;
+}
+@media (min-width: 960px) {
+  .contact {
+    display: flex;
+    flex-direction: row;
+    width: 582px;
+  }
+}
+
+@media (min-width: 960px) {
+  .container {
+    width: 100%;
+  }
 }
 
 .fieldset {
