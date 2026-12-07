@@ -1,4 +1,27 @@
 body {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  background-color: #de4545;
+  width: 100%;
+  height: 90px;
+}
+
+.welcome {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  height: 569px;
+  background-color: #5fe0c9;
+  text-align: center;
+  font-family: Poppins, sans-serif;
+  font-weight: 400;
+  font-size: 32px;
+}
+
+.contacto {
   font-family: Poppins, sans-serif;
   margin: 0;
   padding: 0;
@@ -10,7 +33,6 @@ body {
   display: block;
   max-width: 365px;
   margin: 0 auto;
-  margin-top: 82px;
 }
 @media (min-width: 960px) {
   .component-container {
@@ -19,9 +41,11 @@ body {
 }
 
 .contact-title {
+  padding-top: 60px;
+  margin: 0;
+  font-family: Poppins, sans-serif;
   font-weight: 400;
   font-size: 32px;
-  margin-bottom: 25px;
   text-align: center;
 }
 @media (min-width: 960px) {
